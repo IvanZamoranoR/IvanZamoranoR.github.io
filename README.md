@@ -1,7 +1,6 @@
 # Iván Zamorano — Personal Website
 
-Personal academic / professional website, modeled after [woomora.github.io](https://woomora.github.io/).
-Built with Jekyll using the `pages-themes/minimal` remote theme, hosted on GitHub Pages.
+Personal academic / professional website, modeled after.
 
 ## Structure
 
